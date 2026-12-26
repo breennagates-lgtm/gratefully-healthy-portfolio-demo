@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f6f1">
+    <meta
+      name="description"
+      content="A sanitized portfolio demo for a small bodywork business website. Business and client details are placeholders."
+    >
+    <title>Sample Bodywork Studio | Portfolio Demo</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="#home" aria-label="Sample Bodywork Studio home">
+          <span>Sample Bodywork</span>
+          <small>STUDIO</small>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          Menu
+        </button>
+        <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#feature">Approach</a>
+          <a href="#testimonials">Stories</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="header-call" href="#contact">Contact details</a>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="hero" id="home" aria-labelledby="site-title">
+        <div class="hero-copy">
+          <p class="eyebrow">City, State (placeholder)</p>
+          <h1 id="site-title">A welcoming website for a bodywork practice</h1>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">Add appointment link</a>
+            <a class="button button-secondary" href="#services">Explore services</a>
+          </div>
+          <p class="hero-note">Replace all sample copy with business-approved information.</p>
+        </div>
+        <figure class="hero-image">
+          <img
+            src="assets/portfolio-placeholder.svg"
+            alt="Abstract illustration used as a placeholder image."
+            fetchpriority="high"
+          >
+          <figcaption>Original abstract placeholder illustration.</figcaption>
+        </figure>
+      </section>
+
+      <section class="welcome section-pad" id="welcome" aria-labelledby="welcome-title">
+        <div class="welcome-inner">
+          <p class="eyebrow">Sample Bodywork Studio</p>
+          <h2 id="welcome-title">Welcome!</h2>
+          <p>
+            This portfolio demo shows one possible layout for a small business website.
+            Replace this welcome message with copy approved by the business owner.
+          </p>
+        </div>
+      </section>
+
+      <section class="about section-pad" id="about" aria-labelledby="about-title">
+        <div class="about-copy">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">Practitioner Name</h2>
+          <p class="credentials">Credentials (placeholder)</p>
+          <p>
+            Add a business-approved biography here. Describe the practitioner’s background,
+            services, and approach using accurate information they have approved for
+            publication.
+          </p>
+          <p>
+            Add any appropriate professional details here. Avoid including private client
+            information or unsupported health claims.
+          </p>
+          <a class="text-link" href="#my-approach">Read about the approach</a>
+        </div>
+        <div class="about-images">
+          <img
+            class="portrait"
+            src="assets/portfolio-placeholder.svg"
+            alt="Abstract placeholder illustration; no person is depicted."
+            loading="lazy"
+          >
+        </div>
+      </section>
+
+      <section class="services section-pad" id="services" aria-labelledby="services-title">
+        <div class="section-heading">
+          <p class="eyebrow">Services</p>
+          <h2 id="services-title">Services &amp; Rates</h2>
+        </div>
+        <div class="services-grid">
+          <article class="service-card first-appointment">
+            <h3 class="eyebrow">First Appointment</h3>
+            <p class="service-title">$XX <span>· XX minutes</span></p>
+            <p>
+              Add an accurate, business-approved description of the first appointment and
+              what a new client can expect.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <h3 class="eyebrow">Example Sessions</h3>
+            <p class="service-title">Choose a session length</p>
+            <dl class="rates-list">
+              <div><dt>Session option 1</dt><dd>$XX</dd></div>
+              <div><dt>Session option 2</dt><dd>$XX</dd></div>
+              <div><dt>Session option 3</dt><dd>$XX</dd></div>
+            </dl>
+            <p>Replace these sample options and prices before publishing.</p>
+          </article>
+
+          <article class="service-card payment-card">
+            <h3 class="eyebrow">Payment Notes</h3>
+            <p class="service-title">Add approved details</p>
+            <p>
+              Add current payment methods, receipts, or insurance information only after the
+              business owner has reviewed and approved it.
+            </p>
+          </article>
+
+          <article class="service-card scheduling-card">
+            <h3 class="eyebrow">Hours &amp; Scheduling</h3>
+            <p class="service-title">By appointment</p>
+            <p>
+              Add approved hours, booking instructions, and cancellation terms here. No
+              booking or payment system is included in this demo.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="feature section-pad" id="feature" aria-labelledby="feature-title">
+        <div class="section-heading">
+          <p class="eyebrow">Approach</p>
+          <h2 id="feature-title">A Thoughtful Practice</h2>
+        </div>
+
+        <article class="feature-block">
+          <div>
+            <h3>Describe the Practice</h3>
+            <p>
+              Use this section to explain the business’s services and what clients can expect.
+              Keep descriptions accurate, specific, and approved by the business owner.
+            </p>
+          </div>
+          <img
+            src="assets/portfolio-placeholder.svg"
+            alt="Abstract placeholder illustration; replace with an appropriately licensed image if desired."
+            loading="lazy"
+          >
+        </article>
+
+        <article class="feature-block feature-block-reverse">
+          <div>
+            <h3>Share Useful Information</h3>
+            <p>
+              Add practical details about the space, preparation, and accessibility when the
+              business owner has confirmed them. Do not include identifying client stories.
+            </p>
+          </div>
+          <img
+            src="assets/portfolio-placeholder.svg"
+            alt="Abstract placeholder illustration; no client or practitioner is shown."
+            loading="lazy"
+          >
+        </article>
+
+        <article class="feature-block">
+          <div>
+            <h3 id="my-approach">The Practitioner’s Approach</h3>
+            <p>
+              Describe the practitioner’s approach in their own approved words. This sample
+              text is a prompt, not a claim about any real person or service.
+            </p>
+          </div>
+          <img
+            src="assets/portfolio-placeholder.svg"
+            alt="Abstract placeholder illustration; no product or person is shown."
+            loading="lazy"
+          >
+        </article>
+      </section>
+
+      <section class="testimonials section-pad" id="testimonials" aria-labelledby="testimonials-title">
+        <div class="section-heading">
+          <p class="eyebrow">Stories</p>
+          <h2 id="testimonials-title">Client Feedback</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <blockquote>
+              <p>
+                Testimonial placeholder. Add only client feedback that is approved for
+                publication, with permission appropriate to the intended audience.
+              </p>
+              <footer>— Client name placeholder</footer>
+            </blockquote>
+          </article>
+          <article class="testimonial-card">
+            <blockquote>
+              <p>
+                This sample is not a real client statement. Remove this card or replace it
+                with approved, permissioned feedback before publishing.
+              </p>
+              <footer>— Client name placeholder</footer>
+            </blockquote>
+          </article>
+        </div>
+      </section>
+
+      <section class="faq section-pad" id="faq" aria-labelledby="faq-title">
+        <div class="section-heading">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Can I publish this demo as-is?</summary>
+            <p>No. Replace all placeholder content with accurate, approved business information first.</p>
+          </details>
+          <details>
+            <summary>How should I add client feedback?</summary>
+            <p>
+              Use only feedback the client has explicitly permitted you to publish. Remove
+              identifying or sensitive details unless the client has given specific permission.
+            </p>
+          </details>
+          <details>
+            <summary>Can I use the placeholder illustration?</summary>
+            <p>
+              Yes. It is an original abstract illustration created for this demo. If you add
+              photos, confirm that their licenses permit redistribution and include required
+              credits.
+            </p>
+          </details>
+          <details>
+            <summary>Does this demo accept bookings or payments?</summary>
+            <p>No. It is a static website example with no booking or payment functionality.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+        <div class="contact-copy">
+          <p class="eyebrow">City, State (placeholder)</p>
+          <h2 id="contact-title">Contact the Studio</h2>
+          <p>Add approved contact or appointment details here before publishing.</p>
+        </div>
+        <address>
+          <strong>Sample Bodywork Studio</strong>
+          <span>Business address (placeholder)</span>
+          <span>City, State ZIP (placeholder)</span>
+          <span>Phone or email (placeholder)</span>
+        </address>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#home">Sample Bodywork Studio</a>
+      <p>© 2026 Sample Bodywork Studio · Portfolio demo, not a real business.</p>
+      <p class="license">Replace placeholders and verify all content before publishing.</p>
+    </footer>
+  </body>
+</html>
